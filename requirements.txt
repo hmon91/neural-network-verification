@@ -1,0 +1,16 @@
+# Core — reproduce_figures.py runs with just these three:
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# Notebook Problems 1-4 additionally use cvxpy (the LP) and PyTorch (loading/evaluating
+# the networks):
+cvxpy>=1.3
+torch>=2.0
+
+# Notebook Problems 5-6 (library exploration; easiest on Colab) — install separately:
+#   pip install "jax_verify @ git+https://gitlab.com/neu-autonomy/certifiable-learning/jax_verify@mainline_repo"
+#   pip install auto-lirpa
+#
+# MNIST image download in Problem 4 is optional (falls back to a synthetic image offline):
+#   tensorflow   or   torchvision
